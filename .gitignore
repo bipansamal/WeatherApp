@@ -1,0 +1,28 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+config.env
+config/secret.js
+
+# Logs
+*.log
+npm-debug.log*
+
+# macOS
+.DS_Store
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
